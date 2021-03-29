@@ -1,0 +1,1 @@
+This is a book editor tool copyright nowpaper
